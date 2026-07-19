@@ -1,0 +1,107 @@
+<div class="shop-hero">
+  <span class="section-label">The Collection</span>
+  <h1>
+    Pieces Built for
+    <em style="font-style: italic; color: var(--gold-light)">Presence</em>
+  </h1>
+  <p>Every ZOKBEL piece is made to order. Crafted once. Crafted for you.</p>
+</div>
+<div class="shop-toolbar">
+  <div class="filter-tabs">
+    <button class="filter-tab active" onclick="filterProducts('all', this)">
+      All Pieces
+    </button>
+    <button class="filter-tab" onclick="filterProducts('bridal', this)">
+      Bridal
+    </button>
+    <button class="filter-tab" onclick="filterProducts('woman', this)">
+      Woman
+    </button>
+    <button class="filter-tab" onclick="filterProducts('atelier', this)">
+      Atelier
+    </button>
+    <button class="filter-tab" onclick="filterProducts('accessories', this)">
+      Accessories
+    </button>
+  </div>
+  <span class="shop-count" id="shopCount">12 pieces</span>
+</div>
+<div class="product-grid" id="productGrid"></div>
+<footer class="site-footer" style="margin-top: 2px">
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">Zokbel</div>
+      <p class="footer-tagline">
+        A luxury fashion house rooted in African heritage. Precision-tailored
+        garments for powerful women.
+      </p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Navigate</p>
+      <ul>
+        <li><button onclick="showPage('home')">Home</button></li>
+        <li><button onclick="showPage('shop')">Shop</button></li>
+        <li><button onclick="showPage('about')">Maison</button></li>
+        <li><button onclick="showPage('contact')">Contact</button></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Collections</p>
+      <ul>
+        <li>
+          <button
+            onclick="
+              filterProducts('bridal', null);
+              showPage('shop');
+            "
+          >
+            ZOKBEL Bridal
+          </button>
+        </li>
+        <li>
+          <button
+            onclick="
+              filterProducts('woman', null);
+              showPage('shop');
+            "
+          >
+            ZOKBEL Woman
+          </button>
+        </li>
+        <li>
+          <button
+            onclick="
+              filterProducts('atelier', null);
+              showPage('shop');
+            "
+          >
+            ZOKBEL Atelier
+          </button>
+        </li>
+        <li>
+          <button
+            onclick="
+              filterProducts('accessories', null);
+              showPage('shop');
+            "
+          >
+            Accessories
+          </button>
+        </li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <p class="footer-col-title">Contact</p>
+      <ul>
+        <li><a href="mailto:hello@zokbel.com">hello@zokbel.com</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 ZOKBEL. All rights reserved.</span>
+    <div class="footer-socials">
+      <a href="#">Instagram</a><a href="#">WhatsApp</a>
+    </div>
+  </div>
+</footer>

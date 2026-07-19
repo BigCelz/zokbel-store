@@ -1,0 +1,26 @@
+<nav>
+  <div class="nav-inner">
+    <span class="nav-logo" onclick="showPage('home')">Zokbel</span>
+    <ul class="nav-links">
+      <li><button onclick="showPage('home')" id="nav-home">Home</button></li>
+      <li><button onclick="showPage('shop')" id="nav-shop">Shop</button></li>
+      <li><button onclick="showPage('about')" id="nav-about">Maison</button></li>
+      <li><button onclick="showPage('contact')" id="nav-contact">Contact</button></li>
+    </ul>
+    <div class="nav-right">
+      <button class="cart-btn" onclick="openCart()">
+        <span>Bag</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button onclick="showPage('home'); closeMobileMenu();">Home</button>
+    <button onclick="showPage('shop'); closeMobileMenu();">Shop</button>
+    <button onclick="showPage('about'); closeMobileMenu();">Maison</button>
+    <button onclick="showPage('contact'); closeMobileMenu();">Contact</button>
+  </div>
+</nav>

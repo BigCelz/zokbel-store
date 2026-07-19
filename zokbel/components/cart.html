@@ -1,0 +1,19 @@
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <span class="cart-head-title">Your Bag</span>
+    <button class="cart-close" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot" id="cartFoot" style="display: none">
+    <div class="cart-subtotal-row">
+      <span class="csub-label">Subtotal</span>
+      <span class="csub-amount" id="cartTotal">₦0</span>
+    </div>
+    <p class="cart-note-text">
+      Bespoke pieces are made to order. Our atelier will contact you within 48 hours to confirm measurements and timeline.
+    </p>
+    <button class="checkout-cta-btn" onclick="goCheckout()">Proceed to Checkout</button>
+    <button class="continue-shop-btn" onclick="closeCart()">Continue Shopping</button>
+  </div>
+</div>
